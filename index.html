@@ -4,10 +4,19 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css?family=Open+Sans:400,700&display=swap" rel="stylesheet">
     <title>Tic Tac Toe</title>
 </head>
-<body>
-    
+<body onload="init()">
+    <header class="game-header">
+        <h1>Tic Tac Toe</h1>
+        <p class="subtitle">Circle vs. Cross &mdash; Who will win?</p>
+        <div class="button-row">
+            <button id="startBtn" onclick="startGame()">Start Game</button>
+            <button id="restartBtn" onclick="restartGame()" style="display:none;">Restart Game</button>
+        </div>
+    </header>
+    <div id="content"></div>
     <script src="script.js"></script>
 </body>
 </html>

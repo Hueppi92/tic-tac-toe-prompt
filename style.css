@@ -1,0 +1,122 @@
+.button-row {
+    margin: 20px 0 0 0;
+    text-align: center;
+}
+
+.button-row button {
+    background: linear-gradient(90deg, #ffeb3b 0%, #ffc107 100%);
+    color: #222;
+    font-size: 1.1rem;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 28px;
+    margin: 0 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.12);
+    cursor: pointer;
+    transition: background 0.2s, transform 0.1s;
+}
+
+.button-row button:hover {
+    background: linear-gradient(90deg, #ffe082 0%, #ffd54f 100%);
+    transform: scale(1.05);
+}
+body {
+    background: linear-gradient(135deg, #232526 0%, #414345 100%);
+    min-height: 100vh;
+}
+
+.game-header {
+    text-align: center;
+    padding: 40px 0 10px 0;
+    background: none;
+}
+
+.game-header h1 {
+    font-size: 3rem;
+    color: #ffeb3b;
+    letter-spacing: 2px;
+    margin: 0 0 10px 0;
+    text-shadow: 2px 2px 8px #222, 0 0 10px #ffc107;
+}
+
+.subtitle {
+    color: #fff;
+    font-size: 1.2rem;
+    margin: 0 0 20px 0;
+    letter-spacing: 1px;
+    opacity: 0.85;
+}
+
+table {
+    background: rgba(0,0,0,0.25);
+    border-radius: 18px;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.25);
+    overflow: hidden;
+}
+
+td {
+    background: rgba(255,255,255,0.05);
+    transition: background 0.2s, transform 0.1s;
+    cursor: pointer;
+}
+
+td:hover {
+    background: #ffeb3b33;
+    transform: scale(1.08);
+}
+
+/* Circle and Cross colors */
+td:contains('O') {
+    color: #00e676;
+    text-shadow: 0 0 8px #00e67699;
+}
+td:contains('X') {
+    color: #ff1744;
+    text-shadow: 0 0 8px #ff174499;
+}
+/* Win message styling */
+.win-message {
+    background: linear-gradient(90deg, #ffeb3b 0%, #ffc107 100%);
+    color: #222;
+    font-size: 2rem;
+    font-weight: bold;
+    text-align: center;
+    padding: 30px 0;
+    margin: 40px auto;
+    border-radius: 16px;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.15);
+    max-width: 400px;
+}
+body {
+    background-color: #323232;
+    font-family: 'Open Sans', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+
+
+table {
+    border-collapse: collapse;
+    margin: 40px auto;
+}
+
+td {
+    width: 80px;
+    height: 80px;
+    text-align: center;
+    vertical-align: middle;
+    font-size: 2.5rem;
+    color: #fff;
+    border: 0;
+    /* Remove outer border */
+}
+
+tr:not(:last-child) td {
+    border-bottom: 5px solid #fff;
+}
+
+td:not(:last-child) {
+    border-right: 5px solid #fff;
+}
